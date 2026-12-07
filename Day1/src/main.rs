@@ -123,10 +123,3 @@ fn quicksort(vector: &Vec<[i32;2]>) -> Vec<[i32;2]>
 
     sorted_vector
 }
-
-/*fn swap(vector: Vec<[i32;2]>, i:i32, j:i32)
-{
-    let temp = vector[i];
-    vector[i] = vector[j];
-    vector[j] = temp;
-}*/
